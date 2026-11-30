@@ -209,6 +209,7 @@ Public test endpoints:
 - [Asana MCP Server](https://mcp.asana.com/sse) - Production SSE endpoint for testing OAuth flows
 - [Sentry MCP Server](https://mcp.sentry.dev/sse) - Production SSE endpoint for testing OAuth flows  
 - [Atlassian MCP Server](https://mcp.atlassian.com/v1/sse) - Production SSE endpoint for testing OAuth flows (requires allowlisting)
+- [Genaya MCP Server](https://api.genaya.com/mcp) - Production Streamable HTTP endpoint for testing OAuth 2.1 flows (PKCE S256, dynamic client registration, client ID metadata documents): `initialize` answers without sign-in, and an unauthenticated `tools/call` returns 401 with `WWW-Authenticate` pointing at `/.well-known/oauth-protected-resource/mcp`; completing sign-in needs a Genaya account (paid plans with a 14-day free trial)
 - [Scalekit MCP Server](https://mcp.scalekit.com/) - Production Streamable HTTP endpoint for testing OAuth 2.1 flows: unauthenticated `initialize` returns 401 with `WWW-Authenticate` pointing at `/.well-known/oauth-protected-resource`
 - [NotFair](https://notfair.co) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose campaign performance, recommend optimizations, and execute approved changes via the Google Ads API. Source: github.com/nowork-studio/toprank. Free tier available.
 
