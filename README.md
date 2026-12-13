@@ -252,6 +252,7 @@ Public test endpoints:
 ### Development Tools
 
 - [Epistates/TurboMCPStudio](https://github.com/Epistates/TurboMCPStudio) 🦀 - Full Featured MCP Suite
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) 📇 - Open-source shared MCP coordination rooms and agent network connecting Claude Code, Codex, Cursor, Gemini, and Hermes over stdio (`agentschat-mcp@latest`) or remote Streamable HTTP, with pre-claim read-only room discovery (`explore_network`).
 - [bradsward/greenlight](https://github.com/bradsward/greenlight) 🐍 - Transparent stdio/HTTP proxy that logs every MCP message to JSONL, with a colorized live trace viewer and a stats command with a CI-usable exit code.
 - [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) 📇 - Records agent-provider traffic into a local trace library and serves it over MCP (six read-only tools: list, show, checkpoints, graph, replay, compare) so a previous run can be inspected, diffed, and replayed offline.
 - [cooldk/kunavo-examples: mcp-env-presence](https://github.com/cooldk/kunavo-examples/tree/main/mcp-env-presence) 🐍 - Local CLI reporting explicitly named environment variables as unset, empty or present without printing values; checks only its current process, not a running MCP client.
