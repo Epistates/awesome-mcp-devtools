@@ -217,6 +217,7 @@ Public test endpoints:
 - [Genaya MCP Server](https://api.genaya.com/mcp) - Production Streamable HTTP endpoint for testing OAuth 2.1 flows (PKCE S256, dynamic client registration, client ID metadata documents): `initialize` answers without sign-in, and an unauthenticated `tools/call` returns 401 with `WWW-Authenticate` pointing at `/.well-known/oauth-protected-resource/mcp`; completing sign-in needs a Genaya account (paid plans with a 14-day free trial)
 - [Scalekit MCP Server](https://mcp.scalekit.com/) - Production Streamable HTTP endpoint for testing OAuth 2.1 flows: unauthenticated `initialize` returns 401 with `WWW-Authenticate` pointing at `/.well-known/oauth-protected-resource`
 - [NotFair](https://notfair.co) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose campaign performance, recommend optimizations, and execute approved changes via the Google Ads API. Source: github.com/nowork-studio/toprank. Free tier available.
+- [Health Vietnam MCP Server](https://healthvietnam.com/mcp) - Zero-auth, read-only public Streamable HTTP endpoint for testing unauthenticated `initialize`, `tools/list` (12 clinical and nutrition tools), `tools/call`, `/.well-known/mcp.json` discovery, and custom `User-Agent` header enforcement (default HTTP client UAs return 403). Source: [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com).
 
 ## Libraries
 
