@@ -280,6 +280,7 @@ Public test endpoints:
 - [Writbase/writbase](https://github.com/Writbase/writbase) 📇 - MCP-native task management system for AI agent fleets with multi-agent permissions and inter-agent delegation.
 - [mcp-hub](https://github.com/jiale-cheng-ning/mcp-hub) 🦀 🏠 🍎 🪟 🐧 - TUI dashboard for managing, monitoring, and auditing MCP server configurations across Claude Desktop, Cursor, VS Code, and Windsurf. Auto-discovers configs, runs security audits (plaintext secrets, dangerous permissions, unpinned packages), and health checks.
 - [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) 📇 - Local production-hygiene MCP server and CLI: secret scanning, destructive-command firewall, mutation and flaky-test gates.
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 ## Hosting
 
