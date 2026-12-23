@@ -198,6 +198,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [greynewell/mcpbr](https://github.com/greynewell/mcpbr) 🐍 - Benchmark runner for evaluating MCP server performance and agentic capabilities.
 - [realwigu/mcp-doctor](https://github.com/realwigu/mcp-doctor) 📇 - Zero-config CLI that auto-discovers MCP configs across Claude Code, Cursor, VS Code, Windsurf, and Claude Desktop. Tests connections via JSON-RPC handshake, audits for security issues, and benchmarks latency.
 - [markndg/mcp-probe](https://github.com/markndg/mcp-probe) 🦀 - Rust CLI that validates conformance, schema correctness, and capability negotiation against any MCP server.
+- [scales-baby/mcp-certify-action](https://github.com/scales-baby/mcp-certify-action) 📇 - GitHub Action that checks a remote MCP server against the Claude Connectors Directory requirements: OAuth 2.1 and PKCE metadata, Streamable HTTP, tool definitions, and privacy and docs pages. Fails the job on a failed check and writes the results to the job summary.
 - [isokron-ai/mcp-writecheck-action](https://github.com/isokron-ai/mcp-writecheck-action) 📇 - GitHub Action that runs mcp-writecheck against an MCP server's write tools in CI and reports verdicts per requirement ID of the MCP Write-Safety Requirements (MWS 0.9) and per write path. Ships two Agent Skills for building and calling write tools.
 - [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) 📇 - Rule-based static scanner for agent skills (SKILL.md) and MCP configs: flags `curl|sh` or unpinned `npx` launches, literal secrets in `env` and broad filesystem roots, with file/line findings, SARIF and a GitHub Action. Also runs as a local MCP server (`npx -y ironheights mcp`) that checks a skill before install and pins MCP tool descriptions to flag drift.
 - [webinstudio-plugins/webin-mcp-guard](https://github.com/webinstudio-plugins/webin-mcp-guard) 📇 - Offline MCP config (`mcp.json`) secret scanner, unsafe-command auditor, and LLM context token-cost estimator for VS Code, Cursor, Windsurf, CLI, and GitHub Actions with `--fix` auto-remediation, SARIF 2.1.0 output, and a 100%-local browser scanner.
@@ -294,6 +295,7 @@ Public test endpoints:
 
 - [dart-mcp-server-template](https://github.com/jhgaylor/dart-mcp-server-template) 🎯 - A template repository for creating Dart MCP servers. Provides a starting point with Docker configuration, http+stdio transport bindings, and a standard Dart project structure
 - [rails-mcp-startup-boilerplate](https://github.com/f/mcp-startup-boilerplate) 💎 - A Rails template for creating Paid MCP servers compatible with Claude Integrations. It uses Rails 8.0.2, Devise, Doorkeeper, FastMCP and Stripe. Has a built-in UI.
+- [remote-mcp-oauth-starter](https://github.com/scales-baby/remote-mcp-oauth-starter) 📇 - A TypeScript template for a remote MCP server over Streamable HTTP with its own OAuth 2.1 sign-in: PKCE, Dynamic Client Registration, refresh token rotation, and example read, write and delete tools with annotations. Stores data in SQLite or Upstash Redis.
 
 
 ## Resources
