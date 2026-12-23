@@ -244,6 +244,7 @@ Public test endpoints:
 - [iunera/ypipe](https://github.com/iunera/ypipe) - Self-hosted MCP server and KnowledgePipe Context gateway for multi-tenant RAG, knowledge graphs, and deterministic PII/secret redaction.
 - [lightconetech/mcp-gateway](https://github.com/lightconetech/mcp-gateway) 📇 - A gateway demo for MCP SSE Server
 - [Marouane2005/AgentTaint](https://github.com/Marouane2005/AgentTaint) 🐍 - Security proxy for MCP stdio servers: traces where each tool call's sensitive arguments came from and returns ALLOW, CONFIRM or BLOCK from a Cedar policy.
+- [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) #️⃣ - Hosted MCP server and OpenAI-shaped API over a market of image, video, music and speech models; a quote call returns the hard maximum cost of the next request so an agent can bound a retry loop.
 - [maximhq/bifrost](https://github.com/maximhq/bifrost) 🏎️ - Self-hosted AI gateway with MCP support, multi-provider routing, load balancing, virtual keys, and request logging.
 - [mcpjungle/MCPJungle](https://github.com/mcpjungle/MCPJungle) 🌳 - Self-hosted MCP Registry and Proxy for ai agents
 - [multi-mcp](https://github.com/kfirtoledo/multi-mcp) 🐍 - A flexible and dynamic Multi-MCP Proxy Server that acts as a single MCP server while connecting to and routing between multiple backend MCP servers over STDIO or SSE. Deployable on Kubernetes by exposing a single port, and supports dynamic addition and removal of MCP servers at runtime.
