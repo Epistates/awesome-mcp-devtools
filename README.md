@@ -293,6 +293,7 @@ Public test endpoints:
 > Example code ready to be made into a component of an MCP system.
 
 - [dart-mcp-server-template](https://github.com/jhgaylor/dart-mcp-server-template) 🎯 - A template repository for creating Dart MCP servers. Provides a starting point with Docker configuration, http+stdio transport bindings, and a standard Dart project structure
+- [mcp-server-kit](https://github.com/debanhq/mcp-server-kit) 📇 - A TypeScript template for remote MCP servers over Streamable HTTP. Set up as an OAuth 2.1 resource server with per-tool scopes, deployable to Cloudflare Workers or Node, with tests and the official conformance suite in CI.
 - [rails-mcp-startup-boilerplate](https://github.com/f/mcp-startup-boilerplate) 💎 - A Rails template for creating Paid MCP servers compatible with Claude Integrations. It uses Rails 8.0.2, Devise, Doorkeeper, FastMCP and Stripe. Has a built-in UI.
 
 
