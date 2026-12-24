@@ -203,6 +203,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [webinstudio-plugins/webin-mcp-guard](https://github.com/webinstudio-plugins/webin-mcp-guard) 📇 - Offline MCP config (`mcp.json`) secret scanner, unsafe-command auditor, and LLM context token-cost estimator for VS Code, Cursor, Windsurf, CLI, and GitHub Actions with `--fix` auto-remediation, SARIF 2.1.0 output, and a 100%-local browser scanner.
 - [ShmueLior/mcpprobe](https://github.com/ShmueLior/mcpprobe) #️⃣ - Test kit and CLI for .NET MCP servers built with the official C# SDK. In-memory host, assertions, tool-surface snapshots that fail on breaking changes, and lint.
 - [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) 🐍 - Zero-dependency Python CLI and local stdio MCP server (`uvx`) for offline MCP `tools/list` tool-poisoning & hidden-Unicode prompt-injection scanning, `.jsonl` transcript Base64 context-bloat auditing, keyless OSV.dev + FIRST.org EPSS dependency gating, and SSRF-safe HTTP 402 preflight verification.
+- [ChrisWu132/get-mcp-found](https://github.com/ChrisWu132/get-mcp-found) 📇 - CLI, agent skill and GitHub Action for remote MCP servers: checks tools against the Claude and ChatGPT directory rules, tests whether tool results open in each app, and runs real Claude Code and Codex jobs to see if agents find and pick your server.
 
 ### Authorization Testing
 > Resources for testing MCP servers with authentication and authorization
