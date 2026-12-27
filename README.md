@@ -243,6 +243,7 @@ Public test endpoints:
 - [hamidra/yamcp](https://github.com/hamidra/yamcp) 📇 - An MCP workspace manager to bundle and manage MCP servers in dedicated local workspaces (e.g., for coding, design, research).
 - [iunera/ypipe](https://github.com/iunera/ypipe) - Self-hosted MCP server and KnowledgePipe Context gateway for multi-tenant RAG, knowledge graphs, and deterministic PII/secret redaction.
 - [lightconetech/mcp-gateway](https://github.com/lightconetech/mcp-gateway) 📇 - A gateway demo for MCP SSE Server
+- [logicplanes/kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway whose MCP portal gives clients the tools of connected MCP servers, with sign-in, rights, limits and logs.
 - [Marouane2005/AgentTaint](https://github.com/Marouane2005/AgentTaint) 🐍 - Security proxy for MCP stdio servers: traces where each tool call's sensitive arguments came from and returns ALLOW, CONFIRM or BLOCK from a Cedar policy.
 - [maximhq/bifrost](https://github.com/maximhq/bifrost) 🏎️ - Self-hosted AI gateway with MCP support, multi-provider routing, load balancing, virtual keys, and request logging.
 - [mcpjungle/MCPJungle](https://github.com/mcpjungle/MCPJungle) 🌳 - Self-hosted MCP Registry and Proxy for ai agents
