@@ -235,6 +235,7 @@ Public test endpoints:
 ### Proxies and Gateways
 
 - [adiom-data/grpcmcp](https://github.com/adiom-data/grpcmcp) 🏎️ - A MCP Server that allows access to gRPC API services.
+- [avinashgaurav/taintwall](https://github.com/avinashgaurav/taintwall) 📇 - Approval proxy for MCP stdio servers: after the session reads outside text, tool calls that write or send data wait for a person to approve that exact call; results are redacted.
 - [boilingdata/mcp-server-and-gw](https://github.com/boilingdata/mcp-server-and-gw) 📇 - An MCP stdio to HTTP SSE transport gateway
 - [devlab-group/agent-commerce](https://github.com/devlab-group/agent-commerce) 📇 - Self-hosted gateway that exposes existing HTTP APIs as MCP tools, and also over A2A and plain HTTP, with optional x402 or MPP payment per call.
 - [emicklei/mcp-log-proxy](https://github.com/emicklei/mcp-log-proxy) 🏎️ - An MCP proxy server that offers a Web UI to see the complete message flow.
