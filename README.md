@@ -252,6 +252,7 @@ Public test endpoints:
 - [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) 🐍 – An MCP stdio to SSE transport gateway
 - [TBXark/mcp-proxy](https://github.com/TBXark/mcp-proxy) 🏎️ - An MCP proxy server that aggregates multiple MCP resource servers through a single HTTP server
 - [aakashh242/remote-mcp-adapter](https://github.com/aakashh242/remote-mcp-adapter) 🐍 - An MCP gateway that fixes the "remote filesystem" problem: client sent files become staged uploads, server generated files become fetchable MCP resources.
+- [sunwen1983/mcpgate](https://github.com/sunwen1983/mcpgate) 🏎️ - MCP production gateway with API-key auth, per-key rate limiting, caching, and gatekeeper controls: per-key tool policy (allow / deny / confirm-required) with hash-chained evidence receipts for every decision.
 
 ### Development Tools
 
