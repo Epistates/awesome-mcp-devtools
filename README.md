@@ -88,6 +88,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [MCPcat](https://github.com/mcpcat/mcpcat-typescript-sdk) 📇 - User analytics, session tracking, and live debugging for MCPs
 - [Mastra AI](https://github.com/mastra-ai/mastra) 📇 - Mastra is a Typescript-based AI agent framework that can be used to author MCP servers.
 - [NeuroLink](https://github.com/juspay/neurolink) 📇 - TypeScript-first multi-provider AI SDK from Juspay with built-in MCP client support, 13 major AI providers and 100+ models, streaming, tool calling, and production-grade agent orchestration.
+- [gated-mcp](https://github.com/mthburnsbarber-web/gated-mcp) 📇 - A one-file, zero-dependency Node kit for stdio MCP servers, where tools marked gated answer with a dry run until an environment variable enables them
 
 ### Python
 
