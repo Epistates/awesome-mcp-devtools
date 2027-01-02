@@ -203,6 +203,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [webinstudio-plugins/webin-mcp-guard](https://github.com/webinstudio-plugins/webin-mcp-guard) 📇 - Offline MCP config (`mcp.json`) secret scanner, unsafe-command auditor, and LLM context token-cost estimator for VS Code, Cursor, Windsurf, CLI, and GitHub Actions with `--fix` auto-remediation, SARIF 2.1.0 output, and a 100%-local browser scanner.
 - [ShmueLior/mcpprobe](https://github.com/ShmueLior/mcpprobe) #️⃣ - Test kit and CLI for .NET MCP servers built with the official C# SDK. In-memory host, assertions, tool-surface snapshots that fail on breaking changes, and lint.
 - [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) 🐍 - Zero-dependency Python CLI and local stdio MCP server (`uvx`) for offline MCP `tools/list` tool-poisoning & hidden-Unicode prompt-injection scanning, `.jsonl` transcript Base64 context-bloat auditing, keyless OSV.dev + FIRST.org EPSS dependency gating, and SSRF-safe HTTP 402 preflight verification.
+- [hutao562/mcp-lens](https://github.com/hutao562/mcp-lens) 📇 - Zero-dependency MIT static security scanner and context-window token auditor (20 rules `ML-001`–`ML-020` covering prompt injection, tool poisoning, `mcp.json` drift, and AI-agent GitHub Actions workflows) with OASIS SARIF v2.1.0 output, GitHub Action, CLI (`npx github:hutao562/mcp-lens`), and a 100% offline browser auditor.
 
 ### Authorization Testing
 > Resources for testing MCP servers with authentication and authorization
